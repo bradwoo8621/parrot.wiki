@@ -16,4 +16,5 @@
 1. Let form component support view mode.  
 1. Move form component registration to $pt.LayoutHelper.  
 1. remove activeTabIndex from NTab/NFormTab/NArrayTab, keep active in properties.  
-1. Refact NDate and NSelect, remove the dependencies on bootstrap-datetimepicker and select2.
+1. Refact NDate and NSelect, remove dependencies on bootstrap-datetimepicker and select2.
+1. Remove dependencies on React-Bootstrap.
