@@ -1,4 +1,11 @@
 # Release Log
+#### 0.0.6
+1. Let form component support view mode.  
+1. Move form component registration to $pt.LayoutHelper.  
+1. remove activeTabIndex from NTab/NFormTab/NArrayTab, keep active in properties.  
+1. Refact NDate and NSelect, remove dependencies on bootstrap-datetimepicker and select2.
+1. Remove dependencies on React-Bootstrap.
+
 #### 0.0.5
 1. Model: New API #applyCurrentToBase, #firePostChangeEvent.   
 1. CodeTable: New API #listAllChildren, #listWithHierarchyKeys.  
@@ -12,9 +19,3 @@
 1. NTable. Support row operation buttons hide in popover of more operation button. Support operation enabled monitor.  
 1. NSelectTree: New Component for supporting tree selection and multiple selection.
 
-#### 0.0.6
-1. Let form component support view mode.  
-1. Move form component registration to $pt.LayoutHelper.  
-1. remove activeTabIndex from NTab/NFormTab/NArrayTab, keep active in properties.  
-1. Refact NDate and NSelect, remove dependencies on bootstrap-datetimepicker and select2.
-1. Remove dependencies on React-Bootstrap.
