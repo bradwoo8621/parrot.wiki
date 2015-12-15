@@ -1,5 +1,5 @@
 # Release Log
-#### 1.0.0
+#### 0.1.0
 1. Let form component support view mode.  
 1. Move form component registration to $pt.LayoutHelper.  
 1. remove activeTabIndex from NTab/NFormTab/NArrayTab, keep active in properties.  
