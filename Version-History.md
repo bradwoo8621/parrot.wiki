@@ -1,4 +1,7 @@
 # Release Log
+#### 0.2.x
+1. Remove NDate2 and NSelect2
+
 #### 0.1.x
 1. Let form component support view mode.  
 1. Move form component registration to $pt.LayoutHelper.  
