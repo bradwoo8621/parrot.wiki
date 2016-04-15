@@ -1,4 +1,8 @@
 # Release Log
+#### 0.3.1
+Support asynchronous remote request when define remotely code table on NArrayCheck, NRadio, NSelect, NTree and NSelectTree.
+Asynchronous request on code table which defined on table columns is not supported, prepare the code table data before render table.
+
 #### 0.2.x
 1. Remove NDate2 and NSelect2
 
