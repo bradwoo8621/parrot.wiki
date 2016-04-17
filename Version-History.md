@@ -1,4 +1,9 @@
 # Release Log
+
+#### 0.3.2
+1. Fix the incorrect value when NText use `convertor` attribute and in view mode.
+2. Let NSelect support an array data source again. (in 0.3.1, must be a code table object)
+
 #### 0.3.1
 1. Support asynchronous remote request when define remotely code table on NArrayCheck, NRadio, NSelect, NTree and NSelectTree.
 1. Asynchronous request on code table which defined on table columns is not supported, prepare the code table data before render table.
