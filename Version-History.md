@@ -1,7 +1,7 @@
 # Release Log
 
 #### 0.3.2
-1. Fix the incorrect display value when NText with `convertor` attribute and in view mode.
+1. Fix the incorrect display value when NText with `convertor` attribute and in view mode. (Because the covertor.view function was called twice).
 2. Let NSelect support an array data source again. (in 0.3.1, must be a code table object)
 
 #### 0.3.1
