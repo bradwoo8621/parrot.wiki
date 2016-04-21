@@ -2,10 +2,14 @@
 
 #### 0.3.3
 1. add `transformer` to avoid the conflict rendering in view mode of NText, because of NLabel also has attribute `convertor`. if `transformer` is defined in NText, `convertor` will be ignored.
+1. add `$pt.extendCodeTable` method, let codetable class can be extended.
+1. Bugs  
+    * remove the onclick from dropdown button of split button.
+
 
 #### 0.3.2
 1. Fix the incorrect display value when NText with `convertor` attribute and in view mode. (Because the covertor.view function was called twice).
-2. Let NSelect support an array data source again. (in 0.3.1, must be a code table object)
+1. Let NSelect support an array data source again. (in 0.3.1, must be a code table object)
 
 #### 0.3.1
 1. Support asynchronous remote request when define remotely code table on NArrayCheck, NRadio, NSelect, NTree and NSelectTree.
