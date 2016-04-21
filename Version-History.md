@@ -3,6 +3,7 @@
 #### 0.3.3
 1. add `transformer` to avoid the conflict rendering in view mode of NText, because of NLabel also has attribute `convertor`. if `transformer` is defined in NText, `convertor` will be ignored.
 1. add `$pt.extendCodeTable` method, let codetable class can be extended.
+1. a new key `view` had been added. will apply to NLabel when any component is renderred in view mode if the default view renderer is NLabel.
 1. Bugs  
     * remove the onclick from dropdown button of split button.
     * now NArrayTab can jump to the correct tab if element added or removed
