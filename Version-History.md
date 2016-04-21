@@ -5,7 +5,7 @@
 1. add `$pt.extendCodeTable` method, let codetable class can be extended.
 1. Bugs  
     * remove the onclick from dropdown button of split button.
-
+    * now NArrayTab can jump to the correct tab if element added or removed
 
 #### 0.3.2
 1. Fix the incorrect display value when NText with `convertor` attribute and in view mode. (Because the covertor.view function was called twice).
