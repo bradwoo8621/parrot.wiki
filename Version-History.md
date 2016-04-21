@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.3.3
+1. add `transformer` to avoid the conflict rendering in view mode of NText, because of NLabel also has attribute `convertor`. if `transformer` is defined in NText, `convertor` will be ignored.
+
 #### 0.3.2
 1. Fix the incorrect display value when NText with `convertor` attribute and in view mode. (Because the covertor.view function was called twice).
 2. Let NSelect support an array data source again. (in 0.3.1, must be a code table object)
