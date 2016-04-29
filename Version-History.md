@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.4.0
+Add `$pt.ComponentConstants.CODETABLE_PARENT_VALUE_KEY` and `$pt.ComponentConstants.CODETABLE_RECEIVER_PROXY` to change the ajax behavior of codetable
+
 #### 0.3.3
 1. add `transformer` to avoid the conflict rendering in view mode of NText, because of NLabel also has attribute `convertor`. if `transformer` is defined in NText, `convertor` will be ignored.
 1. add `$pt.extendCodeTable` method, let codetable class can be extended.
@@ -40,4 +43,3 @@
 1. NFormButton: Support drop down style.  
 1. NTable. Support row operation buttons hide in popover of more operation button. Support operation enabled monitor.  
 1. NSelectTree: New Component for supporting tree selection and multiple selection.
-
