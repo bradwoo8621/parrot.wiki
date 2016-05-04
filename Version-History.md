@@ -2,6 +2,7 @@
 
 #### 0.4.1
 Add code table remote visitor proxy.
+See [Sample Code](https://github.com/bradwoo8621/parrot/wiki/Code-Table-Customized-Visitor)
 
 #### 0.4.0
 Add `$pt.ComponentConstants.CODETABLE_PARENT_VALUE_KEY` and `$pt.ComponentConstants.CODETABLE_RECEIVER_PROXY` to change the ajax behavior of codetable
