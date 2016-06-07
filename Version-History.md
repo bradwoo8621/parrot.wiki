@@ -1,5 +1,12 @@
 # Release Log
 
+#### 0.4.12
+Add TAB control when dialog shown, force focus to dialog when other control gain the focus.  
+Add NText.TRIM to switch the auto trim for NText input, default is false. And `{comp: {trim: boolean}}` for single control.
+
+#### 0.4.2 - 0.4.11
+Sorry, I already forgot the logs...
+
 #### 0.4.1
 Add code table remote visitor proxy.
 See [Sample Code](https://github.com/bradwoo8621/parrot/wiki/Code-Table-Customized-Visitor)
