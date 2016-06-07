@@ -4,8 +4,39 @@
 Add TAB control when dialog shown, force focus to dialog when other control gain the focus.  
 Add NText.TRIM to switch the auto trim for NText input, default is false. And `{comp: {trim: boolean}}` for single control.
 
-#### 0.4.2 - 0.4.11
-Sorry, I already forgot the logs...
+#### 0.4.11
+Fix the NSearch cannot render in view mode in table cell.  
+Fix: evt.model is window when validate fired in some case
+
+#### 0.4.10
+Fix the flicking on NArrayTab when remove data from model.  
+Let NTable support column.headerAlign, add into header style.  
+Let NArrayTab rebuild state.tabs every render
+
+#### 0.4.9
+Set label when not defined in inline cell editor
+
+#### 0.4.8
+Set parent for validate 'table'.  
+Add inputName to file.  
+
+#### 0.4.7
+Fix: lost focus when key in filter text of NSelect popup
+
+#### 0.4.5
+add instance level receiver proxy for code table  
+let style of NButton can be a function
+
+#### 0.4.4
+upgrade moment-taiwan to 0.0.4  
+fixed: left invalid text in datetime picker
+
+#### 0.4.3
+fix: onloading tag will not change  
+remove "please select" from NSelect in view mode
+
+#### 0.4.2
+add global code table remote proxy
 
 #### 0.4.1
 Add code table remote visitor proxy.
