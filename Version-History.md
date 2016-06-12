@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.4.13
+Add `delay` for NFormCell, see guide of NFormCell for more information.
+
 #### 0.4.12
 Add TAB control when dialog shown, force focus to dialog when other control gain the focus.  
 Add NText.TRIM to switch the auto trim for NText input, default is false. And `{comp: {trim: boolean}}` for single control.
