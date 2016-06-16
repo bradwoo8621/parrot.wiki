@@ -1,5 +1,9 @@
 # Release Log
 
+#### 0.4.14
+Let NSelect support up/down arrow key to navigate options, and enter key to choose option.  
+Add `rowModel` as second parameter (the first is a JSON object) in rowOperation of NTable.
+
 #### 0.4.13
 Add `delay` for NFormCell, see guide of NFormCell for more information.
 
