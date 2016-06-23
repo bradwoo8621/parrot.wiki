@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.4.15
+Fix comparision when text input, and set method of model interface.
+
 #### 0.4.14
 Let NSelect support up/down arrow key to navigate options, and enter key to choose option.  
 Add `rowModel` as second parameter (the first is a JSON object) in rowOperation of NTable.
