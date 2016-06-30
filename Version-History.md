@@ -2,9 +2,9 @@
 
 #### 0.4.16
 Let the first option be active in NSelect  
-Add support for NFile in array type.  
-Add index header text and width constants for NTable
-Add defaultTime wrapper and run clock option for NDateTime
+Add support for NFile in array type  
+Add index header text and width constants for NTable  
+Add default time wrapper and run clock option for NDateTime
 
 #### 0.4.15
 Fix comparision when text input, and set method of model interface.
