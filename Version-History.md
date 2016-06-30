@@ -1,5 +1,10 @@
 # Release Log
 
+#### 0.4.16
+let the first option be active in NSelect  
+add support for NFile in array type.  
+add index header text and width constants for NTable
+
 #### 0.4.15
 Fix comparision when text input, and set method of model interface.
 
