@@ -1,5 +1,10 @@
 # Release Log
 
+#### 0.4.17
+Let NFile support the latest bootstrap-file-input (4.3.3)  
+Fix: cannot keyin IME (oriental charset) in filter text of NSelect  
+Fix: forbid the arrow up/down to change scroll of window when NSelect popover opened
+
 #### 0.4.16
 Let the first option be active in NSelect  
 Add support for NFile in array type  
