@@ -2,6 +2,7 @@
 
 #### 0.4.18
 Fix Issue: #47, #48.
+Let NTable support no data reminder
 
 #### 0.4.17
 Let NFile support the latest bootstrap-file-input (4.3.3)  
