@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.4.18
+Fix Issue: #47, #48.
+
 #### 0.4.17
 Let NFile support the latest bootstrap-file-input (4.3.3)  
 Fix: cannot keyin IME (oriental charset) in filter text of NSelect  
