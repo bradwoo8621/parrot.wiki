@@ -1,7 +1,7 @@
 # Release Log
 
 #### 0.4.18
-Fix Issue: #47, #48.
+Fix Issue: #47, #48.  
 Let NTable support no data reminder
 
 #### 0.4.17
