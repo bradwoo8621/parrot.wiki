@@ -1,5 +1,12 @@
 # Release Log
 
+#### 0.4.20
+Incorrect style of NSelect in IE10, clear and drop icon aligns to left, correct is aligns to right.  
+Button must click twice in firefox, change to mouseup event.
+
+#### 0.4.19
+Fixed: NTable lost error when in 2 level arrays data model
+
 #### 0.4.18
 Fix Issue: #47, #48.  
 Let NTable support no data reminder
