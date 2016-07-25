@@ -1,5 +1,9 @@
 # Release Log
 
+#### 0.4.21
+Let NSelect gain focus when choose option.  
+Fixed: expandLevel not effective in NTree.
+
 #### 0.4.20
 Incorrect style of NSelect in IE10, clear and drop icon aligns to left, correct is aligns to right.  
 Button must click twice in firefox, change to mouseup event.
