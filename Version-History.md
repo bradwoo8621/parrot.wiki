@@ -1,5 +1,10 @@
 # Release Log
 
+#### 0.4.22
+Fix NSelect layout in IE9/10.  
+Let nodeClick only responds label click in NTree.  
+Fix more row operations dropdown cannot display correct in NTable.
+
 #### 0.4.21
 Let NSelect gain focus when choose option.  
 Fixed: expandLevel not effective in NTree.
