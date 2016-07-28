@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.4.24
+fix the package version mistake. v0.4.22 and v0.4.23 is not published to npm successfully.
+
 #### 0.4.23
 Let cell component monitor visible attribute. In previous versions, only NFormCell monitors visible attribute.
 
