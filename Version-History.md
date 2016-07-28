@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.4.23
+Let cell component monitor visible attribute. In previous versions, only NFormCell monitors visible attribute.
+
 #### 0.4.22
 Fix NSelect layout in IE9/10.  
 Let nodeClick only responds label click in NTree.  
