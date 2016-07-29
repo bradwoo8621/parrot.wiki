@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.4.25
+fix: exception raised in render proxy on NSelect, NRadio, NArrayCheck since NCodeTableWrapper has not layout.
+
 #### 0.4.24
 fix the package version mistake. v0.4.22 and v0.4.23 is not published to npm successfully.
 
