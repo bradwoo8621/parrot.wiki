@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.4.26
+Fix NSelect layout in IE9/10.  
+
 #### 0.4.25
 fix: exception raised in render proxy on NSelect, NRadio, NArrayCheck since NCodeTableWrapper has not layout.
 
