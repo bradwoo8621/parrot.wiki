@@ -1,5 +1,14 @@
 # Release Log
 
+#### 0.4.29
+Mobile NDateTime, NSelect, NSelectTree support, there are 2 modes: backdrop or fixOnBottom
+
+#### ~~0.4.28~~
+~~Mobile original date picker and select support.~~
+
+#### 0.4.27
+Let width support string
+
 #### 0.4.26
 Fix NSelect layout in IE9/10.  
 
