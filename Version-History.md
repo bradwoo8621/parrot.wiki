@@ -1,5 +1,9 @@
 # Release Log
 
+#### 0.4.30
+Extract Mixin popover and array component.  
+Extract react lifecycle methods to component base.
+
 #### 0.4.29
 Mobile NDateTime, NSelect, NSelectTree support, there are 2 modes: backdrop or fixOnBottom
 
