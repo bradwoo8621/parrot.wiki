@@ -1,5 +1,9 @@
 # Release Log
 
+#### 0.4.31
+Move popover control methods to mixin.  
+Fixed: lost validation listener in NFormCell, retrieve them.
+
 #### 0.4.30
 Extract Mixin popover and array component.  
 Extract react lifecycle methods to component base.
