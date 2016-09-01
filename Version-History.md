@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.5.0
+NFile mobile support
+
 #### 0.4.31
 Move popover control methods to mixin.  
 Fixed: lost validation listener in NFormCell, retrieve them.
