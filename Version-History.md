@@ -1,5 +1,11 @@
 # Release Log
 
+#### 0.5.2
+fixed: when array tab has array component inside, focus lost when data changed in internal array component
+
+#### 0.5.1
+remove tabIndex when component is disabled
+
 #### 0.5.0
 NFile mobile support
 
