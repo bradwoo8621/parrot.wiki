@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.5.3
+
+
 #### 0.5.2
 fixed: when array tab has array component inside, focus lost when data changed in internal array component
 
