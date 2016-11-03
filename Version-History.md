@@ -1,7 +1,8 @@
 # Release Log
 
 #### 0.5.3
-
+add dataId as fifth parameter into validation global rule function.  
+or as fourth parameter if validation rule is defined as a function directly
 
 #### 0.5.2
 fixed: when array tab has array component inside, focus lost when data changed in internal array component
