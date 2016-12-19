@@ -1,5 +1,8 @@
 # Release Log
 
+#### 0.5.4
+let didUpdate check on loading status, same as didMount. Only for NSelect.
+
 #### 0.5.3
 add dataId as fifth parameter into validation global rule function.  
 or as fourth parameter if validation rule is defined as a function directly
