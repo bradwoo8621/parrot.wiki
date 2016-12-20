@@ -4,6 +4,7 @@
 let NSelect option click support deferred, use comp: {optionClick: function() {return deferred;}}
 
 #### 0.5.5
+for all popover components:  
 change display:block to display:''  
 add css: {popover: 'custom-popover-css'}
 
