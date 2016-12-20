@@ -1,5 +1,12 @@
 # Release Log
 
+#### 0.5.6
+let NSelect option click support deferred, use comp: {optionClick: function() {return deferred;}}
+
+#### 0.5.5
+change display:block to display:''  
+add css: {popover: 'custom-popover-css'}
+
 #### 0.5.4
 let didUpdate check on loading status, same as didMount. Only for NSelect.
 
