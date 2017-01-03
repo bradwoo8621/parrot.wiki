@@ -1,5 +1,15 @@
 # Release Log
 
+#### 0.5.9
+let NText default delay 300ms after text changed to set value to model  
+add comp: {hierarchyPublisher: func/false} attribute, call it if is a function, and pass 4 arguments(parent model, data id, event of row model, index of row model) to this function. or do nothing if is false. anyway, default behavior(call #update of parent model, to force refresh components) should be prevented if the attribute is declared.
+
+#### 0.5.8
+add a flag into component clicked, prevent the request sending in afterDidUpdate which invoked by component updating by click
+
+#### 0.5.7
+revert popover from display:'' to display:block
+
 #### 0.5.6
 let NSelect option click support deferred, use comp: {optionClick: function() {return deferred;}}
 
